@@ -1,0 +1,66 @@
+# ARIA - Requirements.txt
+# Python 3.11+
+
+# Core LLM & Framework
+anthropic==0.48.0
+langgraph==0.2.20
+langchain==0.3.5
+langchain-anthropic==0.2.0
+
+# FastAPI & Web
+fastapi==0.115.0
+uvicorn==0.32.0
+websockets==14.1
+python-multipart==0.0.9
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# Browser Automation
+playwright==1.48.1
+
+# Voice (STT/TTS)
+openai-whisper==20240930
+coqui-tts==0.16.0
+librosa==0.10.1
+soundfile==0.12.1
+pyaudio==0.2.13
+
+# Media
+pydub==0.25.1
+wave==0.0.2
+
+# Integrations
+python-telegram-bot==21.7
+requests==2.32.3
+python-dotenv==1.0.1
+pyyaml==6.0.2
+
+# Database & Storage
+sqlite3==3.46.1
+
+# Utilities
+python-dateutil==2.9.0
+pytz==2024.2
+pathlib==1.0.1
+click==8.1.8
+rich==13.8.0
+tabulate==0.9.0
+
+# Logging & Monitoring
+python-json-logger==2.0.8
+loguru==0.7.2
+
+# Security
+cryptography==43.0.0
+PyJWT==2.9.2
+
+# Testing
+pytest==8.2.2
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+
+# Development
+black==24.10.0
+flake8==7.1.1
+mypy==1.14.0
+isort==5.13.2
